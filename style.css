@@ -1,0 +1,255 @@
+/* =====================================
+   1. GOOGLE FONTS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+/* =====================================
+   2. GLOBAL SETTINGS
+===================================== */
+
+:root {
+    --bg: #e9e7df;
+    --ink: #171816;
+    --muted: #77786f;
+    --accent: #d5ff3f;
+    --line: rgba(23, 24, 22, 0.22);
+
+    --mono: 'DM Mono', monospace;
+    --sans: 'Space Grotesk', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   3. HEADER AND NAVIGATION
+===================================== */
+
+.site-header {
+    height: 78px;
+    padding: 0 5vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid var(--line);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.logo span {
+    color: #8aab00;
+}
+
+.nav-links {
+    display: flex;
+    gap: 34px;
+}
+
+.nav-links a {
+    font: 10px var(--mono);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.5;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font: 10px var(--mono);
+}
+
+.availability i {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+    background: #8aab00;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* =====================================
+   4. COMMON SECTION SETTINGS
+===================================== */
+
+.section-wrap {
+    padding: 100px 10vw;
+}
+
+.eyebrow {
+    font: 10px var(--mono);
+    letter-spacing: 0.06em;
+    color: var(--muted);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.heading-line {
+    height: 1px;
+    background: var(--line);
+    flex: 1;
+}
+
+.section-title {
+    font-size: clamp(3rem, 6vw, 6rem);
+    line-height: 0.95;
+    letter-spacing: -0.08em;
+    font-weight: 500;
+}
+
+.section-title em {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+
+/* =====================================
+   5. HERO SECTION
+===================================== */
+
+.hero {
+    min-height: calc(100vh - 78px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding-top: 9vh;
+}
+
+.hero-title {
+    font-size: clamp(4.5rem, 11.5vw, 11rem);
+    line-height: 0.82;
+
+    letter-spacing: -0.095em;
+    margin: 55px 0 38px;
+
+    font-weight: 600;
+}
+
+.hero-title em {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.period {
+    color: #8aab00;
+}
+
+.hero-bottom {
+    display: grid;
+    grid-template-columns: 1fr 100px 1fr;
+
+    align-items: end;
+    gap: 30px;
+}
+
+.hero-intro {
+    max-width: 380px;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.round-link {
+    width: 64px;
+    height: 64px;
+
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.round-link:hover {
+    background: var(--accent);
+    transform: rotate(45deg);
+}
+
+.vertical-note {
+    text-align: right;
+    font: 10px var(--mono);
+    line-height: 1.8;
+}
+
+.hero-rule {
+    display: flex;
+    justify-content: space-between;
+
+    border-top: 1px solid var(--line);
+
+    margin-top: 70px;
+    padding-top: 14px;
+
+    color: var(--muted);
+    font: 10px var(--mono);
+}
+
+
+/* =====================================
+   6. ABOUT SECTION
+===================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8vw;
+    margin: 75px 0;
+}
+
+.about-copy {
+    max-width: 470px;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-copy p {
+    margin-bottom: 15px;
+}
+
+.about-copy strong {
+    font-weight
